@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      form {
+        width: 30%;
+        margin: 50px auto;
+        border-radius: 5px;
+        padding: 20px;
+   
+      }
+ 
+      legend {
+         background-color: hwb(217 7% 0%);
+         color: white;
+          text-align: right;
+         }
+ 
+        label {
+            display: inline-block;
+            width: 60px;
+            text-align: left;
+            vertical-align: top;
+       }
+ 
+       input[type="text"], input[type="email"], textarea    {
+            width: 200px;
+            box-sizing: border-box;
+            border: 1px solid #ff0000;
+           
+       }
+ 
+      input[type="submit"] {
+        background-color: hwb(217 7% 0%);
+        color: white;
+        padding: 10px 10px;
+        border: none;
+        cursor: pointer;
+      }
+ 
+      input[type="submit"]:hover {
+        background-color: #ff0000;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Contact Us</h1>
+ 
+    <form action="/submit" method="post">
+      <fieldset>
+        <legend>Rememer to fill  all fields:</legend>
+ 
+       
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required /><br />
+       
+        <br />
+ 
+   
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required /><br />
+       
+        <br />
+ 
+       
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" required ></textarea> <br />
+   
+ 
+        <p>
+          Subscribe to
+          <br />
+          newletter
+        </p>
+ 
+        <input type="submit" value="Submit" />
+ 
+       </fieldset>
+    </form>
+  </body>
+</html>
